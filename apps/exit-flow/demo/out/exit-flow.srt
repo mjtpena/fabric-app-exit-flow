@@ -1,0 +1,71 @@
+1
+00:00:03,207 --> 00:00:07,448
+Winter receptions fill fast, and a venue licence number alone
+
+2
+00:00:07,448 --> 00:00:10,647
+never tells you if the room can empty in time.
+
+3
+00:00:11,097 --> 00:00:15,760
+Exit Flow calculates real capacity from floor area, licence,
+
+4
+00:00:15,760 --> 00:00:19,957
+and hydraulic exit flow, then tracks live door counts.
+
+5
+00:00:21,071 --> 00:00:25,961
+Tonight at Harbour Winter Pavilion, Today flags a blocked fire door immediately.
+
+6
+00:00:26,411 --> 00:00:30,772
+Clicking that item focuses West Fire Door on the floor plan,
+
+7
+00:00:30,772 --> 00:00:35,641
+where stacked banquet chairs cut egress capacity below the licence.
+
+8
+00:00:36,456 --> 00:00:39,023
+Switching to the Egress time lens shows
+
+9
+00:00:39,023 --> 00:00:42,116
+the hydraulic load across every remaining exit.
+
+10
+00:00:42,566 --> 00:00:47,130
+Pressing Run drill removes the largest double doors and streams the
+
+11
+00:00:47,130 --> 00:00:51,626
+crowd toward the remaining exits with a live clear-time stopwatch.
+
+12
+00:00:52,430 --> 00:00:54,726
+Now we switch to the Fire Warden and
+
+13
+00:00:54,726 --> 00:00:57,340
+open Walk Exits to inspect the perimeter.
+
+14
+00:00:57,790 --> 00:01:02,712
+Clearing the stacked chairs from West Fire Door raises egress capacity
+
+15
+00:01:02,712 --> 00:01:06,930
+above the licence and drops the drill clear time right away.
+
+16
+00:01:07,738 --> 00:01:11,824
+Finally, the Capacity Card gives the venue a printable sign
+
+17
+00:01:11,824 --> 00:01:15,218
+with the exact same binding limit shown in Today.
+
+18
+00:01:15,668 --> 00:01:20,238
+Real capacity, live counts, and verified exit checks in one Fabric app.
